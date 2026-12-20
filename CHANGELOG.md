@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.5
 
 - Fix the UEFI memory-test boot entry never being added to the live ISO: `memtest86+-efi` installs `memtest86x64.efi`, but the build looked for `memtest.efi`. `doctor` and `create` now find it.
 
