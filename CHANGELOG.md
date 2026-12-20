@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fix the UEFI memory-test boot entry never being added to the live ISO: `memtest86+-efi` installs `memtest86x64.efi`, but the build looked for `memtest.efi`. `doctor` and `create` now find it.
+
 ## 0.3.4
 
 - Fix `create reset` failing with the `--encrypt` error (also with `--explain` and `--dry-run`) when the user config holds `encrypt = "false"`: `config set` writes quoted strings, which were read as true. Quoted bools and ints in the config file are now converted.
