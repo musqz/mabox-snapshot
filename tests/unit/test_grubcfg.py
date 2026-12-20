@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pytest
 
-from mabox_snapshot import grubcfg
+from mabox_snapshot import constants, grubcfg
 
 
 def test_build_grub_cfg_one_entry_per_kernel_plus_safe_graphics():
@@ -108,3 +108,7 @@ def test_build_splash_command_crops_to_fill_full_canvas_edge_to_edge():
     assert "-bordercolor" not in cmd
     assert "-border" not in cmd
     assert "-composite" not in cmd  # plain resize/crop, no gradient overlay
+
+
+def test_memtest_efi_source_matches_packaged_filename():
+    assert constants.MEMTEST_EFI_SRC.name == "memtest86x64.efi"

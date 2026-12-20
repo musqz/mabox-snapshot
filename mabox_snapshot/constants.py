@@ -143,7 +143,7 @@ GRUB_UNICODE_FONT = Path("/usr/share/grub/unicode.pf2")
 # into the ISO's /boot/memtest86+/ and grubcfg emits a matching
 # ${grub_platform}-guarded entry (paths hardcoded there, as with vmlinuz).
 MEMTEST_BIOS_SRC = Path("/boot/memtest86+/memtest.bin")
-MEMTEST_EFI_SRC = Path("/boot/memtest86+/memtest.efi")
+MEMTEST_EFI_SRC = Path("/boot/memtest86+/memtest86x64.efi")
 
 # Verified at /usr/share/manjaro-tools/mkinitcpio.conf (manjaro-tools-iso-git
 # package) -- the exact HOOKS/MODULES a live ISO's initramfs needs for the
